@@ -51,6 +51,7 @@
 \setlength{\parindent}{2em}
 \setlength{\parskip}{0.12\baselineskip}
 \setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{2}
 
 \hypersetup{
   colorlinks=true,
@@ -158,6 +159,17 @@
   \par\addvspace{1.45\baselineskip}%
 }
 
+\newcommand{\anthology@entrytoc}[1]{%
+  \phantomsection
+  \bookmark[level=2,dest={\@currentHref}]{#1}%
+  \begingroup
+    \let\Hy@writebookmark\anthology@gobblefive
+    \addcontentsline{toc}{subsection}{#1}%
+  \endgroup
+}
+
+\newcommand{\anthology@gobblefive}[5]{}
+
 \newcommand{\anthology@leftentryhead}[3]{%
   \Needspace{8\baselineskip}%
   \par\addvspace{1.45\baselineskip}%
@@ -169,6 +181,7 @@
 
 \newcommand{\anthology@centerentryhead}[3]{%
   \Needspace{8\baselineskip}%
+  \anthology@entrytoc{#2}%
   \par\addvspace{1.45\baselineskip}%
   \begingroup
     \centering
@@ -181,6 +194,7 @@
 
 \newcommand{\anthology@compactcenterentryhead}[3]{%
   \Needspace{8\baselineskip}%
+  \anthology@entrytoc{#2}%
   \par\addvspace{1.45\baselineskip}%
   \begingroup
     \centering
@@ -240,7 +254,9 @@
 
 \NewDocumentEnvironment{cipiece}{O{} m O{} O{}}
   {%
-    \anthology@compactcenterentryhead{#1}{\anthology@cititle{#2}{#3}}{#4}%
+    \ifstrempty{#3}
+      {\anthology@compactcenterentryhead{#1}{#2}{#4}}
+      {\anthology@compactcenterentryhead{#1}{#2·#3}{#4}}%
     \anthology@poetrybodybegin{0.25\baselineskip}%
   }
   {%
