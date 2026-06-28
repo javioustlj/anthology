@@ -1,0 +1,54 @@
+% Compile with XeLaTeX. This template favors a bookish pairing:
+% LXGW Neo ZhiSong for Chinese prose, LXGW WenKai for Chinese poetry,
+% and Source Serif 4 for Latin text.
+\defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+
+\IfFontExistsTF{Source Serif 4}
+  {\setmainfont{Source Serif 4}}
+  {\IfFontExistsTF{TeX Gyre Pagella}
+    {\setmainfont{TeX Gyre Pagella}}
+    {}}
+
+\IfFontExistsTF{LXGW Neo ZhiSong Plus}
+  {\setCJKmainfont[
+    AutoFakeBold=2.2,
+    ItalicFont={LXGW Neo ZhiSong Plus},
+    BoldItalicFont={LXGW Neo ZhiSong Plus}
+  ]{LXGW Neo ZhiSong Plus}}
+  {\IfFontExistsTF{LXGW Neo ZhiSong}
+    {\setCJKmainfont[
+      AutoFakeBold=2.2,
+      ItalicFont={LXGW Neo ZhiSong},
+      BoldItalicFont={LXGW Neo ZhiSong}
+    ]{LXGW Neo ZhiSong}}
+    {\IfFontExistsTF{Noto Serif CJK SC}
+      {\setCJKmainfont{Noto Serif CJK SC}}
+      {}}}
+
+\IfFontExistsTF{LXGW WenKai Medium}
+  {\newCJKfontfamily\anthologyPoetryFont[
+    BoldFont={LXGW WenKai Medium},
+    ItalicFont={LXGW WenKai},
+    BoldItalicFont={LXGW WenKai Medium}
+  ]{LXGW WenKai}}
+  {\IfFontExistsTF{LXGW WenKai}
+    {\newCJKfontfamily\anthologyPoetryFont[
+      AutoFakeBold=2.0,
+      ItalicFont={LXGW WenKai},
+      BoldItalicFont={LXGW WenKai}
+    ]{LXGW WenKai}}
+    {}}
+
+\IfFontExistsTF{Noto Sans CJK SC}
+  {\setCJKsansfont{Noto Sans CJK SC}}
+  {}
+
+\IfFontExistsTF{Noto Sans Mono CJK SC}
+  {\setCJKmonofont{Noto Sans Mono CJK SC}}
+  {}
+
+\IfFontExistsTF{JetBrains Mono}
+  {\setmonofont{JetBrains Mono}}
+  {\IfFontExistsTF{DejaVu Sans Mono}
+    {\setmonofont{DejaVu Sans Mono}}
+    {}}

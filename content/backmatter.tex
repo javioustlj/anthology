@@ -1,0 +1,41 @@
+\chapter*{后记}
+\addcontentsline{toc}{chapter}{后记}
+
+可以在这里记录全书的编选原则、版权说明、版本变更，或下一版想补充的主题。
+
+\anthologydivider
+
+\noindent\textbf{常用条目格式}
+
+\begin{verbatim}
+\begin{poempiece}[作者]{标题}[朝代/出处]
+第一行诗
+第二行诗
+\end{poempiece}
+\entrysource{出处}
+\entrynote{自己的札记}
+\entrytags{标签 / 标签}
+
+% 现代诗和歌词也可使用 poempiece，按分行录入即可。
+
+\begin{cipiece}[作者]{词牌}[题名][朝代/出处]
+\cistanza{上阕}
+上片文字
+\cistanza{下阕}
+下片文字
+\end{cipiece}
+
+\begin{quotepiece}[作者]{短句标题}[出处]
+名言内容。
+\end{quotepiece}
+
+\begin{prosepiece}[作者]{文章标题}[节选]
+散文段落。
+\end{prosepiece}
+
+\begin{parallelpiece}[作者 / 译者]{标题}[出处]
+Original text.
+\switchcolumn
+译文。
+\end{parallelpiece}
+\end{verbatim}
