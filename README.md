@@ -1,6 +1,6 @@
 # Anthology LaTeX Template
 
-这是一套用于摘抄成册的 LaTeX 模板，适合诗、词、名言警句、散文片段和中英对照内容。默认使用 A5 纸张，面向电子 PDF 和小册子打印。
+这是一套用于摘抄成册的 LaTeX 模板，适合诗、词、名言警句、散文片段和中英对照内容。默认使用 A4 纸张，面向电子 PDF 和常规打印。
 
 ## Build
 
@@ -90,6 +90,7 @@ To be, or not to be: that is the question.
 - 卷标题和节标题保持左对齐；诗词题目和散文标题居中，名言和中英对照条目标题左对齐。
 - 诗词和散文条目标题会作为 subsection 级目录项写入 PDF，方便在目录和书签中索引具体篇目。
 - 诗词正文使用“文本块居中、块内左对齐”的排法；词可用 `\cistanza{上阕}`、`\cistanza{下阕}` 在源码中标记分阕，版面只保留分段留白。
-- 字体默认优先使用 `LXGW Neo ZhiSong Plus` 作为中文主字体，`LXGW WenKai` 作为中文诗词字体，`Source Serif 4` 作为英文主字体；缺失时会回退到系统可用字体。
+- A4 版式默认使用四号正文，页边距和诗词行宽按打印阅读调整。
+- 字体默认优先使用 `Source Han Serif SC Medium` 作为中文主字体，`LXGW WenKai` 作为中文诗词字体，`Source Serif 4` 作为英文主字体；缺失时会回退到系统可用字体。
 - 若要添加新卷，在 `content/` 新建 `.tex` 文件，并在 `main.tex` 中 `\input{...}`。
 - 如果本机缺字体，可以在 `config/fonts.tex` 中替换为自己喜欢的中英文字体。

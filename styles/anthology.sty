@@ -30,14 +30,14 @@
 \providecommand{\anthologyPoetryFont}{}
 
 \geometry{
-  a5paper,
-  top=18mm,
-  bottom=20mm,
-  inner=18mm,
-  outer=18mm,
+  a4paper,
+  top=27mm,
+  bottom=30mm,
+  inner=32mm,
+  outer=32mm,
   headheight=23pt,
-  headsep=7mm,
-  footskip=9mm
+  headsep=8mm,
+  footskip=12mm
 }
 
 \definecolor{anthologyInk}{HTML}{242424}
@@ -76,13 +76,13 @@
     number = \chinese{chapter},
     format = {\Huge\bfseries\raggedright\color{anthologyAccent}},
     aftername = {\quad},
-    beforeskip = 12pt,
-    afterskip = 28pt
+    beforeskip = 18pt,
+    afterskip = 32pt
   },
   section = {
     format = {\Large\bfseries\raggedright\color{anthologyInk}},
-    beforeskip = 16pt,
-    afterskip = 8pt
+    beforeskip = 20pt,
+    afterskip = 10pt
   },
   subsection = {
     format = {\large\bfseries\raggedright\color{anthologyMuted}},
@@ -215,12 +215,12 @@
 }
 
 \newlength{\anthologyPoetryMaxWidth}
-\setlength{\anthologyPoetryMaxWidth}{0.86\textwidth}
+\setlength{\anthologyPoetryMaxWidth}{0.72\textwidth}
 
 \newcommand{\anthology@poetrybodybegin}[1]{%
   \begingroup
   \anthologyPoetryFont
-  \small
+  \normalsize
   \setlength{\parindent}{0pt}%
   \setlength{\parskip}{#1}%
   \par\noindent\hfill
@@ -287,6 +287,7 @@
   {%
     \anthology@centerentryhead{#1}{#2}{#3}%
     \begingroup
+    \fontsize{12.5}{21}\selectfont
     \setlength{\parindent}{2em}%
     \setlength{\parskip}{0.45\baselineskip}%
     \ignorespaces
@@ -301,7 +302,7 @@
   {%
     \anthology@leftentryhead{#1}{#2}{#3}%
     \begingroup
-    \setlength{\columnsep}{1.4em}%
+    \setlength{\columnsep}{2.2em}%
     \begin{paracol}{2}
     \small
     \setlength{\parindent}{0pt}%

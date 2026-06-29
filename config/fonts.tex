@@ -1,6 +1,6 @@
 % Compile with XeLaTeX. This template favors a bookish pairing:
-% LXGW Neo ZhiSong for Chinese prose, LXGW WenKai for Chinese poetry,
-% and Source Serif 4 for Latin text.
+% Source Han Serif SC Medium for Chinese prose/body text,
+% LXGW WenKai for Chinese poetry, and Source Serif 4 for Latin text.
 \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
 
 \IfFontExistsTF{Source Serif 4}
@@ -9,21 +9,30 @@
     {\setmainfont{TeX Gyre Pagella}}
     {}}
 
-\IfFontExistsTF{LXGW Neo ZhiSong Plus}
+\IfFontExistsTF{Source Han Serif SC}
   {\setCJKmainfont[
-    AutoFakeBold=2.2,
-    ItalicFont={LXGW Neo ZhiSong Plus},
-    BoldItalicFont={LXGW Neo ZhiSong Plus}
-  ]{LXGW Neo ZhiSong Plus}}
-  {\IfFontExistsTF{LXGW Neo ZhiSong}
+    UprightFont={* Medium},
+    BoldFont={* Bold},
+    ItalicFont={* Medium},
+    BoldItalicFont={* Bold}
+  ]{Source Han Serif SC}}
+  {\IfFontExistsTF{LXGW Neo ZhiSong Plus}
     {\setCJKmainfont[
+      FakeBold=0.45,
       AutoFakeBold=2.2,
-      ItalicFont={LXGW Neo ZhiSong},
-      BoldItalicFont={LXGW Neo ZhiSong}
-    ]{LXGW Neo ZhiSong}}
-    {\IfFontExistsTF{Noto Serif CJK SC}
-      {\setCJKmainfont{Noto Serif CJK SC}}
-      {}}}
+      ItalicFont={LXGW Neo ZhiSong Plus},
+      BoldItalicFont={LXGW Neo ZhiSong Plus}
+    ]{LXGW Neo ZhiSong Plus}}
+    {\IfFontExistsTF{LXGW Neo ZhiSong}
+      {\setCJKmainfont[
+        FakeBold=0.45,
+        AutoFakeBold=2.2,
+        ItalicFont={LXGW Neo ZhiSong},
+        BoldItalicFont={LXGW Neo ZhiSong}
+      ]{LXGW Neo ZhiSong}}
+      {\IfFontExistsTF{Noto Serif CJK SC}
+        {\setCJKmainfont{Noto Serif CJK SC}}
+        {}}}}
 
 \IfFontExistsTF{LXGW WenKai Medium}
   {\newCJKfontfamily\anthologyPoetryFont[
